@@ -7,7 +7,7 @@
   "min_years": 2,
   "districts_in_file": 1018,
   "dropped_too_few_years": 0,
-  "crosswalk": "NCES CCD LEA directory 2025-26 (ccd_lea_029_2526_w_0a_050626.csv): LEAID -> ST_LEAID (TX- + TEA district number)",
+  "crosswalk": "NCES CCD LEA directory 2025-26 (ccd_lea_029_2526_w_0a_050626.csv, Texas extract ccd_lea_tx_2526.csv): LEAID -> ST_LEAID (TX- + TEA district number)",
   "unmatched_to_tea_id": [
     {
       "nces_id": "4841130",
