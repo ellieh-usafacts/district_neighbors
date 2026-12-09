@@ -1,0 +1,13 @@
+{
+  "year": "2024-25",
+  "rows_in_file": 1219,
+  "charters_removed": 194,
+  "rows_saved": 1025,
+  "non_charter_missing_tea_type": [
+    "HARRIS COUNTY DEPT OF ED",
+    "LONE STAR SCHOOL DISTRICT",
+    "TEXAS SCH FOR THE BLIND & VISUALLY IMPAIRED",
+    "TEXAS SCH FOR THE DEAF",
+    "WINDHAM SCHOOL DISTRICT"
+  ]
+}

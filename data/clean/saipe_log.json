@@ -1,0 +1,16 @@
+{
+  "income_years": [
+    2022,
+    2023,
+    2024
+  ],
+  "min_years": 2,
+  "districts_in_file": 1018,
+  "dropped_too_few_years": 0,
+  "districts_saved": 1018,
+  "years_available_counts": {
+    "3": 1017,
+    "2": 1
+  },
+  "masking": "SAIPE publishes model-based estimates for every district; no values are masked."
+}
