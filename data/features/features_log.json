@@ -1,0 +1,161 @@
+{
+  "join": [
+    {
+      "source": "district_type",
+      "matched": 1019,
+      "universe_only": [],
+      "source_only": [
+        "022903",
+        "101000",
+        "227622",
+        "227905",
+        "227906",
+        "236903"
+      ]
+    },
+    {
+      "source": "saipe",
+      "matched": 1016,
+      "universe_only": [
+        "031916",
+        "152504",
+        "227506"
+      ],
+      "source_only": [
+        "022903"
+      ]
+    }
+  ],
+  "filter": [
+    {
+      "step": "missing 2+ features",
+      "removed": 0,
+      "remaining": 1019,
+      "districts": []
+    }
+  ],
+  "imputation": {
+    "rule": "one missing feature -> Texas median of the universe",
+    "medians": {
+      "ln_avg_enroll": 6.903077689431026,
+      "mean_emergbil_ratio": 0.08116856527233922,
+      "enroll_trend": -0.0020804005545264964,
+      "poverty_rate": 0.17833333333333334,
+      "locale_ordinal": 11.0
+    },
+    "districts_by_feature": {
+      "ln_avg_enroll": 0,
+      "mean_emergbil_ratio": 0,
+      "enroll_trend": 0,
+      "poverty_rate": 3,
+      "locale_ordinal": 0
+    },
+    "districts": [
+      {
+        "district_number": "031916",
+        "district_name": "SOUTH TEXAS ISD",
+        "imputed_features": "poverty_rate"
+      },
+      {
+        "district_number": "152504",
+        "district_name": "TEXAS TECH UNIVERSITY K-12",
+        "imputed_features": "poverty_rate"
+      },
+      {
+        "district_number": "227506",
+        "district_name": "UNIVERSITY OF TEXAS AT AUSTIN H S",
+        "imputed_features": "poverty_rate"
+      }
+    ]
+  },
+  "correlation": {
+    "matrix": {
+      "ln_avg_enroll": {
+        "ln_avg_enroll": 1.0,
+        "mean_emergbil_ratio": 0.4294,
+        "enroll_trend": 0.1633,
+        "poverty_rate": -0.1592,
+        "locale_ordinal": -0.7935
+      },
+      "mean_emergbil_ratio": {
+        "ln_avg_enroll": 0.4294,
+        "mean_emergbil_ratio": 1.0,
+        "enroll_trend": -0.0369,
+        "poverty_rate": 0.235,
+        "locale_ordinal": -0.3726
+      },
+      "enroll_trend": {
+        "ln_avg_enroll": 0.1633,
+        "mean_emergbil_ratio": -0.0369,
+        "enroll_trend": 1.0,
+        "poverty_rate": -0.2728,
+        "locale_ordinal": -0.0097
+      },
+      "poverty_rate": {
+        "ln_avg_enroll": -0.1592,
+        "mean_emergbil_ratio": 0.235,
+        "enroll_trend": -0.2728,
+        "poverty_rate": 1.0,
+        "locale_ordinal": 0.0898
+      },
+      "locale_ordinal": {
+        "ln_avg_enroll": -0.7935,
+        "mean_emergbil_ratio": -0.3726,
+        "enroll_trend": -0.0097,
+        "poverty_rate": 0.0898,
+        "locale_ordinal": 1.0
+      }
+    },
+    "flagged_over_0.8": []
+  },
+  "winsorize": {
+    "ln_avg_enroll": {
+      "p01": 4.251310909245072,
+      "p99": 10.929093586831907,
+      "capped_low": 11,
+      "capped_high": 11
+    },
+    "mean_emergbil_ratio": {
+      "p01": 0.0,
+      "p99": 0.5806495089601243,
+      "capped_low": 0,
+      "capped_high": 11
+    },
+    "enroll_trend": {
+      "p01": -0.07563034236980147,
+      "p99": 0.1296749224928796,
+      "capped_low": 11,
+      "capped_high": 11
+    },
+    "poverty_rate": {
+      "p01": 0.0346,
+      "p99": 0.40218666666666647,
+      "capped_low": 11,
+      "capped_high": 11
+    }
+  },
+  "standardize": {
+    "ln_avg_enroll": {
+      "mean": 7.093739083204438,
+      "sd": 1.5617896136396732
+    },
+    "mean_emergbil_ratio": {
+      "mean": 0.122842884065152,
+      "sd": 0.11961611322052458
+    },
+    "enroll_trend": {
+      "mean": 0.0011422778051656155,
+      "sd": 0.0322849705598075
+    },
+    "poverty_rate": {
+      "mean": 0.18614882564605822,
+      "sd": 0.07954278264632916
+    },
+    "locale_ordinal": {
+      "mean": 9.41315014720314,
+      "sd": 3.2031424382798215
+    }
+  },
+  "final_universe": 1019,
+  "missing_tea_type": []
+}

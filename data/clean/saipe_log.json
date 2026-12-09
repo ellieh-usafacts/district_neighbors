@@ -1,0 +1,23 @@
+{
+  "income_years": [
+    2022,
+    2023,
+    2024
+  ],
+  "min_years": 2,
+  "districts_in_file": 1018,
+  "dropped_too_few_years": 0,
+  "crosswalk": "NCES CCD LEA directory 2025-26 (ccd_lea_029_2526_w_0a_050626.csv, Texas extract ccd_lea_tx_2526.csv): LEAID -> ST_LEAID (TX- + TEA district number)",
+  "unmatched_to_tea_id": [
+    {
+      "nces_id": "4841130",
+      "saipe_name": "Spring Creek Independent School District"
+    }
+  ],
+  "name_differences_after_normalizing": 9,
+  "districts_saved": 1017,
+  "years_available_counts": {
+    "3": 1017
+  },
+  "masking": "SAIPE publishes model-based estimates for every district; no values are masked."
+}

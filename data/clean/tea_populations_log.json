@@ -1,0 +1,86 @@
+{
+  "years_all": [
+    "2020-2021",
+    "2021-2022",
+    "2022-2023",
+    "2023-2024",
+    "2024-2025",
+    "2025-2026"
+  ],
+  "years_recent": [
+    "2023-2024",
+    "2024-2025",
+    "2025-2026"
+  ],
+  "masking_by_year": [
+    {
+      "year": "2020-2021",
+      "all_enrollment_masked": 1,
+      "emergent_bilingual_masked": 169,
+      "districts": 1204
+    },
+    {
+      "year": "2021-2022",
+      "all_enrollment_masked": 2,
+      "emergent_bilingual_masked": 167,
+      "districts": 1207
+    },
+    {
+      "year": "2022-2023",
+      "all_enrollment_masked": 1,
+      "emergent_bilingual_masked": 162,
+      "districts": 1209
+    },
+    {
+      "year": "2023-2024",
+      "all_enrollment_masked": 1,
+      "emergent_bilingual_masked": 153,
+      "districts": 1207
+    },
+    {
+      "year": "2024-2025",
+      "all_enrollment_masked": 1,
+      "emergent_bilingual_masked": 159,
+      "districts": 1208
+    },
+    {
+      "year": "2025-2026",
+      "all_enrollment_masked": 0,
+      "emergent_bilingual_masked": 169,
+      "districts": 1202
+    }
+  ],
+  "large_masked_enroll_threshold": 5000,
+  "eb_mask_large_district_years": 0,
+  "eb_filled_with_5_district_years_recent_universe": 417,
+  "eb_filled_with_5_districts_recent_universe": 177,
+  "filter_log": [
+    {
+      "step": "TEA districts in latest 3 school years",
+      "removed": null,
+      "remaining": 1216
+    },
+    {
+      "step": "not open in latest TEA year (2025-2026)",
+      "removed": 14,
+      "remaining": 1202
+    },
+    {
+      "step": "charter (charter_status != TRADITIONAL ISD/CSD)",
+      "removed": 182,
+      "remaining": 1020
+    },
+    {
+      "step": "fewer than 2 years of enrollment in latest 3",
+      "removed": 1,
+      "remaining": 1019
+    },
+    {
+      "step": "fewer than 2 years of Emergent Bilingual in latest 3",
+      "removed": 0,
+      "remaining": 1019
+    }
+  ],
+  "trend_min_years": 4,
+  "missing_trend_in_universe": 0
+}
