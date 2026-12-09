@@ -1,0 +1,96 @@
+{
+  "build_date": "2026-12-09",
+  "state": "TX",
+  "features": [
+    "ln_avg_enroll",
+    "mean_emergbil_ratio",
+    "enroll_trend",
+    "poverty_rate",
+    "locale_ordinal"
+  ],
+  "weights": {
+    "ln_avg_enroll": 1.0,
+    "mean_emergbil_ratio": 1.0,
+    "enroll_trend": 1.0,
+    "poverty_rate": 1.0,
+    "locale_ordinal": 1.0
+  },
+  "distance": "euclidean on z-scores",
+  "k_stored": 25,
+  "universe_rules": [
+    "traditional ISD/CSD (TEA charter_status); charters excluded and cross-checked against TEA District Type",
+    "open in latest TEA year (2025-26)",
+    ">= 2 of the latest 3 years of enrollment and Emergent Bilingual data",
+    "missing one feature -> Texas median; missing two or more -> dropped"
+  ],
+  "winsorize": {
+    "percentiles": [
+      1,
+      99
+    ],
+    "cutoffs": {
+      "ln_avg_enroll": {
+        "p01": 4.251310909245072,
+        "p99": 10.929093586831907
+      },
+      "mean_emergbil_ratio": {
+        "p01": 0.0,
+        "p99": 0.5806495089601243
+      },
+      "enroll_trend": {
+        "p01": -0.07563034236980147,
+        "p99": 0.1296749224928796
+      },
+      "poverty_rate": {
+        "p01": 0.0346,
+        "p99": 0.40218666666666647
+      }
+    },
+    "not_winsorized": [
+      "locale_ordinal"
+    ]
+  },
+  "standardize": {
+    "ln_avg_enroll": {
+      "mean": 7.093739083204438,
+      "sd": 1.5617896136396732
+    },
+    "mean_emergbil_ratio": {
+      "mean": 0.122842884065152,
+      "sd": 0.11961611322052458
+    },
+    "enroll_trend": {
+      "mean": 0.0011422778051656155,
+      "sd": 0.0322849705598075
+    },
+    "poverty_rate": {
+      "mean": 0.18614882564605822,
+      "sd": 0.07954278264632916
+    },
+    "locale_ordinal": {
+      "mean": 9.41315014720314,
+      "sd": 3.2031424382798215
+    }
+  },
+  "few_close_peers": {
+    "rule": "distance to 5th peer >= p98",
+    "cutoff": 1.6551228700962894
+  },
+  "match_reasons": {
+    "rule": "2 features with the smallest |z gap|, plus a 3rd if its gap < 0.5",
+    "labels": {
+      "ln_avg_enroll": "enrollment",
+      "mean_emergbil_ratio": "English learner share",
+      "enroll_trend": "enrollment trend",
+      "poverty_rate": "child poverty rate",
+      "locale_ordinal": "locale"
+    }
+  },
+  "years": {
+    "tea_special_populations_size_el": "2023-24 to 2025-26 (3-year average)",
+    "tea_special_populations_trend": "2020-21 to 2025-26 (6 years)",
+    "census_saipe_income_years": "2022 to 2024 (3-year average, >= 2 years required)",
+    "tea_district_type": "2024-25"
+  },
+  "n_districts": 1019
+}
