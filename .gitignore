@@ -3,3 +3,4 @@ __pycache__/
 .ipynb_checkpoints/
 *:Zone.Identifier
 ccd_lea_029_*.csv
+output/app_lookup/
